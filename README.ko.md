@@ -4,6 +4,8 @@
 
 부당한 공동행위(담합) 과징금이 얼마쯤 나올지 「과징금부과 세부기준 등에 관한 고시」 단계대로 범위를 계산하고, 최근 공동행위 의결 125건에서 공정위가 실제로 어떻게 했는지 옆에 보여 줍니다. HTML 파일 하나라서 `index.html`을 브라우저로 열면 됩니다. 설치할 것이 없고 넣은 값은 화면 밖으로 나가지 않습니다.
 
+**바로 써 보기:** [hyeokyun-kr.github.io/kftc-cartel-fine-calculator](https://hyeokyun-kr.github.io/kftc-cartel-fine-calculator/)
+
 ![계산기](docs/images/calculator.png)
 
 ## 하는 일

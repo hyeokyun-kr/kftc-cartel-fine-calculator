@@ -4,6 +4,8 @@
 
 Estimate the range of a Korea Fair Trade Commission (KFTC) fine for a cartel (부당한 공동행위) step by step under the KFTC's fining notice, and see what the Commission actually did in 125 recent cartel decisions. It is one HTML file: open `index.html` in a browser. Nothing is installed and nothing you type leaves the page.
 
+**Demo:** [hyeokyun-kr.github.io/kftc-cartel-fine-calculator](https://hyeokyun-kr.github.io/kftc-cartel-fine-calculator/)
+
 ![Calculator](docs/images/calculator.png)
 
 ## What it does
